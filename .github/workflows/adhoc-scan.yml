@@ -171,7 +171,7 @@ jobs:
       # analysis is restricted to scan-input via the paths config. upload: never
       # keeps ad-hoc results out of the Security tab.
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4
+        uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4
         continue-on-error: true
         with:
           languages: python
@@ -181,7 +181,7 @@ jobs:
               - scan-input
 
       - name: Analyze with CodeQL
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4
+        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4
         continue-on-error: true
         with:
           output: codeql-results
